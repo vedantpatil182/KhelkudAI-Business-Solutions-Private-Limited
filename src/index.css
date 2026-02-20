@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0D5C4F;
+  --color-secondary: #1A1A1A;
+  --color-background-light: #F8FAFC;
+  --color-background-dark: #0F172A;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --radius-DEFAULT: 0.75rem;
+}
+
+:root {
+  --font-plus-jakarta: "Plus Jakarta Sans", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(13, 92, 79, 0.95) 0%, rgba(26, 26, 26, 0.9) 100%);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+.sidebar-item-active {
+  background-color: #0D5C4D;
+  color: white !important;
+}
+
+/* Custom Utilities */
+@utility text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
